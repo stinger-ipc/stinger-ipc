@@ -246,10 +246,11 @@ def main(
 
     resolve_protobuf_messages(stinger, config_obj, inname)
 
-    print(f"🚥 [bold cyan]SIGNALS:[/bold cyan] {len(stinger.signals)}")
-    print(f"💠 [bold cyan]METHODS:[/bold cyan] {len(stinger.methods)}")
+    print(f"📒[bold cyan]INTERFACE:[/bold cyan] {stinger.name} v{stinger.version}")
+    print(f"🚥  [bold cyan]SIGNALS:[/bold cyan] {len(stinger.signals)}")
+    print(f"💠  [bold cyan]METHODS:[/bold cyan] {len(stinger.methods)}")
     print(f"📣 [bold cyan]COMMANDS:[/bold cyan] {len(stinger.commands)}")
-    print(f"🍌   [bold cyan]PROPS:[/bold cyan] {len(stinger.properties)}")
+    print(f"🍌    [bold cyan]PROPS:[/bold cyan] {len(stinger.properties)}")
 
     params: dict[str, Any] = {
         "stinger": stinger,
