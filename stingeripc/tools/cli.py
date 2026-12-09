@@ -137,6 +137,7 @@ def validate(
 
     INPUT_FILE is the .stinger.yaml file
     """
+    print(f"▶️ [bold cyan]VERSION:[/bold cyan] {__version__}")
     input_obj = parse_yaml_file(input_file)
     stingeripc_version = (input_obj.get("stingeripc") or {}).get("version")
     if not stingeripc_version:
